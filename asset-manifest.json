@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/Portfolio/static/css/main.12d435e0.css",
+    "main.js": "/Portfolio/static/js/main.d06e90e1.js",
+    "static/js/415.4d6acbeb.chunk.js": "/Portfolio/static/js/415.4d6acbeb.chunk.js",
+    "static/js/787.1ed0c42c.chunk.js": "/Portfolio/static/js/787.1ed0c42c.chunk.js",
+    "static/media/project1.png": "/Portfolio/static/media/project1.a90c4c75518f9a5d4105.png",
+    "static/media/project2.png": "/Portfolio/static/media/project2.6938fc07d55a1f232797.png",
+    "static/media/logo.png": "/Portfolio/static/media/logo.8db09d87e4dac9e6a7aa.png",
+    "static/media/home-main.svg": "/Portfolio/static/media/home-main.541f8179af8209ce03ccf2178fe62dbf.svg",
+    "static/media/about.png": "/Portfolio/static/media/about.aee0f771fbfc1e7b8fa8.png",
+    "static/media/Aifaz CV new .pdf": "/Portfolio/static/media/Aifaz CV new .b7d1ff131db617a50901.pdf",
+    "static/media/home-bg.jpg": "/Portfolio/static/media/home-bg.dc52d5d40a40b13154b0.jpg",
+    "static/media/avatar.svg": "/Portfolio/static/media/avatar.e27644f2a968b5c30002ba1089f3e738.svg",
+    "static/media/pre.svg": "/Portfolio/static/media/pre.bd0c0388a60ddfce7033.svg",
+    "index.html": "/Portfolio/index.html",
+    "main.12d435e0.css.map": "/Portfolio/static/css/main.12d435e0.css.map",
+    "main.d06e90e1.js.map": "/Portfolio/static/js/main.d06e90e1.js.map",
+    "415.4d6acbeb.chunk.js.map": "/Portfolio/static/js/415.4d6acbeb.chunk.js.map",
+    "787.1ed0c42c.chunk.js.map": "/Portfolio/static/js/787.1ed0c42c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.12d435e0.css",
+    "static/js/main.d06e90e1.js"
+  ]
+}
